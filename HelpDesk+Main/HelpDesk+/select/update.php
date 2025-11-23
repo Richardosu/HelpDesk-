@@ -1,4 +1,6 @@
 
+$protect = true;
+if ($protect) require_once '../require_login.php';
 <?php
 require_once '../conexao.php';
 header('Content-Type: application/json');

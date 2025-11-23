@@ -1,5 +1,6 @@
-
 <?php
+$protect = true;
+if ($protect) require_once '../require_login.php';
 require_once '../conexao.php';
 header('Content-Type: application/json');
 $dados = json_decode(file_get_contents('php://input'), true);

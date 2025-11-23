@@ -5,10 +5,12 @@ const listaCard = document.getElementById("lista-chamado");
 const template = document.getElementById("template-chamado");
 const listaIDSinput = [];
 loadTable('chamado', listaCard, template, [
-	"conta-codigo",
-	"conta-nome",
-	"conta-cpf",
-	"conta-idF",
-	"conta-email",
-	"conta-senha"
+	"chamado-codigo",
+	"chamado-bo",
+	"chamado-status",
+	"chamado-data_abertura",
+	"chamado-nome_cliente",
+	"chamado-cpf_cliente",
+	"chamado-nome_funcionario",
+	"chamado-cargo"
 ], listaIDSinput);
