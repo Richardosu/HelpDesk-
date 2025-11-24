@@ -38,6 +38,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
                 
                 if ($result && mysqli_num_rows($result) > 0) {
                     $conta = mysqli_fetch_assoc($result);
+                    var_dump($conta);
                     
                     // Verificar senha
                     if (password_verify($senha, $conta['senha'])) {
